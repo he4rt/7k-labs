@@ -7,8 +7,9 @@ import { ME } from './shared/types';
 import {
   HomeMember, VagasMember, VagaDetail, PropostasMember,
   TrilhasMember, RankingScreen, LaboratorioScreen,
-  ArtigosScreen, CompeticoesScreen, EventosScreen, PerfilMember,
+  ArtigosScreen, CompeticoesScreen, EventosScreen,
 } from './screens/screens-member';
+import { PerfilPage } from './features/perfil';
 
 const TWEAKS_DEFAULT = { primary: 'rose' as string, density: 'compact' as string };
 
@@ -65,7 +66,7 @@ export default function App() {
 
   const SCREENS: Record<string, ReactNode> = {
     'm-home': <HomeMember goto={goto}/>,
-    'm-perfil': <PerfilMember/>,
+    'm-perfil': <PerfilPage/>,
     'm-vagas': <VagasMember goto={goto}/>,
     'm-vaga': <VagaDetail goto={goto}/>,
     'm-propostas': <PropostasMember/>,
