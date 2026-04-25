@@ -1,6 +1,6 @@
 import { useState as uS, useRef, useEffect } from 'react';
-import { I } from '../components/icons';
-import { Chip, Avatar, Button, Card, Progress, MatchScore, DatePill, Tabs, StatusChip, MiniCalendar, PlatformIcon } from '../components/primitives';
+import { I } from '../shared/ui/icons';
+import { Chip, Avatar, Button, Card, Progress, MatchScore, DatePill, Tabs, StatusChip, MiniCalendar, PlatformIcon } from '../shared/ui/primitives';
 import { ME, PROPOSALS, JOBS, TRACKS, EXPLORE_TRACKS, EVENTS, RANKING } from '../data';
 
 const MONTHS_DATA = {

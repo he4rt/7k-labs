@@ -1,6 +1,6 @@
 import { useState, useEffect, type ReactNode } from 'react';
-import { I } from './components/icons';
-import { Avatar, Button, Chip } from './components/primitives';
+import { I } from './shared/ui/icons';
+import { Avatar, Button, Chip } from './shared/ui/primitives';
 import { ME } from './data';
 import {
   HomeMember, VagasMember, VagaDetail, PropostasMember,
