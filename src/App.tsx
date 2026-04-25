@@ -7,11 +7,12 @@ import { ME } from './shared/types';
 import {
   HomeMember, VagasMember, VagaDetail, PropostasMember,
   TrilhasMember, LaboratorioScreen,
-  ArtigosScreen, CompeticoesScreen,
+  CompeticoesScreen,
 } from './screens/screens-member';
 import { PerfilPage } from './features/perfil';
 import { RankingPage } from './features/ranking';
 import { EventosPage } from './features/eventos';
+import { ArtigosPage } from './features/artigos';
 
 const TWEAKS_DEFAULT = { primary: 'rose' as string, density: 'compact' as string };
 
@@ -75,7 +76,7 @@ export default function App() {
     'm-trilhas': <TrilhasMember/>,
     'm-ranking': <RankingPage/>,
     'm-lab': <LaboratorioScreen/>,
-    'm-artigos': <ArtigosScreen/>,
+    'm-artigos': <ArtigosPage/>,
     'm-comp': <CompeticoesScreen/>,
     'm-eventos': <EventosPage/>,
   };

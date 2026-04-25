@@ -1,0 +1,16 @@
+export const ARTICLES = [
+  {id:1,author:'Ana Martins',color:3,role:'Backend Developer · Júnior',badges:['autor'],title:'Como estruturar um projeto Node.js escalável',tags:['Node.js','Arquitetura'],likes:48,comments:12,when:'Há 3 horas',readTime:'6 min',views:342,xp:25,preview:'Quando um projeto Node.js cresce, a estrutura inicial pode se tornar um gargalo. Neste artigo, compartilho os padrões que uso para manter o código organizado…'},
+  {id:2,author:'Rafael Oliveira',color:4,role:'Fullstack Developer · Pleno',badges:['top10'],title:'React Server Components na prática: o que mudou',tags:['React','Next.js'],likes:92,comments:23,when:'Há 5 horas',readTime:'8 min',views:567,xp:30,preview:'RSCs mudaram fundamentalmente como pensamos em renderização no React. Depois de 3 meses usando em produção, aqui está o que aprendi sobre performance e DX…'},
+  {id:3,author:'Camila Lima',color:7,role:'UX/UI Designer · Júnior',badges:['autor'],title:'Design Tokens: do Figma ao código em 5 passos',tags:['Design System','CSS'],likes:67,comments:15,when:'Há 1 dia',readTime:'5 min',views:289,xp:20,preview:'Design Tokens são a ponte entre design e código. Vou mostrar como extraí-los do Figma e implementei num projeto real com Tailwind e CSS custom properties…'},
+  {id:4,author:'Pedro Costa',color:5,role:'DevOps Engineer · Pleno',badges:[],title:'Terraform 101: infraestrutura como código sem medo',tags:['DevOps','Terraform'],likes:35,comments:8,when:'Há 1 dia',readTime:'7 min',views:198,xp:25,preview:'Se você ainda provisiona infraestrutura manualmente, este artigo é para você. Vou guiar desde a instalação até o primeiro deploy automatizado na AWS…'},
+  {id:5,author:'Thiago Almeida',color:3,role:'Frontend Developer · Sênior',badges:['top10','autor'],title:'TypeScript 5.5: 3 features que vão mudar seu código',tags:['TypeScript'],likes:124,comments:31,when:'Há 2 dias',readTime:'4 min',views:890,xp:20,preview:'A versão 5.5 trouxe inferência de predicados, expressões regulares tipadas e imports isolados. Veja exemplos práticos de cada feature e como começar a usar hoje…'},
+  {id:6,author:'Lucas Ferreira',color:1,role:'Frontend Developer · Pleno',badges:['top10','autor'],title:'Performance Web: lazy loading além do básico',tags:['React','Performance'],likes:56,comments:9,when:'Há 3 dias',readTime:'6 min',views:412,xp:25,preview:'Todo mundo conhece React.lazy, mas existem técnicas avançadas como route-based splitting, prefetch on hover e intersection-based loading que fazem diferença real…'},
+];
+
+export const MY_ARTICLES = [
+  {id:10,title:'Performance Web: lazy loading além do básico',status:'publicada',likes:56,comments:9,views:412,when:'Há 3 dias',xpEarned:75},
+  {id:11,title:'Guia completo de Tailwind CSS v4: o que mudou',status:'publicada',likes:89,comments:18,views:634,when:'Há 1 semana',xpEarned:120},
+  {id:12,title:'TypeScript 5.5: features que vão mudar seu código',status:'publicada',likes:124,comments:31,views:890,when:'Há 2 semanas',xpEarned:180},
+  {id:13,title:'Hooks customizados reutilizáveis em React',status:'publicada',likes:34,comments:7,views:198,when:'Há 3 semanas',xpEarned:50},
+  {id:14,title:'Node.js: estruturando projetos escaláveis',status:'publicada',likes:48,comments:12,views:342,when:'Há 1 mês',xpEarned:65},
+];
