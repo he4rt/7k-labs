@@ -4,9 +4,7 @@ import { AppShell, applyTweaks } from './shared/layouts';
 import type { NavItem, ScreenMeta } from './shared/layouts';
 import { TweaksPanel } from './shared/layouts/TweaksPanel';
 import { ME } from './shared/types';
-import {
-  HomeMember,
-} from './screens/screens-member';
+import { HomePage } from './features/home';
 import { VagasPage, VagaDetailPage } from './features/vagas';
 import { PropostasPage } from './features/propostas';
 import { LabPage } from './features/lab';
@@ -71,7 +69,7 @@ export default function App() {
   const meta = SCREEN_META[screen] || SCREEN_META['m-home'];
 
   const SCREENS: Record<string, ReactNode> = {
-    'm-home': <HomeMember goto={goto}/>,
+    'm-home': <HomePage goto={goto}/>,
     'm-perfil': <PerfilPage/>,
     'm-vagas': <VagasPage goto={goto}/>,
     'm-vaga': <VagaDetailPage goto={goto}/>,

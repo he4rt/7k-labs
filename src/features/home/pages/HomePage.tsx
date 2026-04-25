@@ -1,12 +1,12 @@
-import { I } from '../shared/ui/icons';
-import { Chip, Avatar, Button, Card, Progress, StatusChip } from '../shared/ui/primitives';
-import { ME } from '../shared/types';
-import { JOBS } from '../features/vagas/data/jobs';
-import { PROPOSALS } from '../features/propostas/data/propostas';
-import { TRACKS } from '../features/trilhas/data/tracks';
-import { EventsCalendarSection } from '../features/eventos';
+import { I } from '../../../shared/ui/icons';
+import { Chip, Avatar, Button, Card, Progress, StatusChip } from '../../../shared/ui/primitives';
+import { ME } from '../../../shared/types';
+import { JOBS } from '../../vagas/data/jobs';
+import { PROPOSALS } from '../../propostas/data/propostas';
+import { TRACKS } from '../../trilhas/data/tracks';
+import { EventsCalendarSection } from '../../eventos';
 
-function HomeMember({ goto }) {
+export function HomePage({ goto }: { goto: (key: string) => void }) {
   return (
     <div className="screen">
       <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:16}} className="mb-4">
@@ -292,5 +292,3 @@ function HomeMember({ goto }) {
     </div>
   );
 }
-
-export { HomeMember };
