@@ -6,8 +6,9 @@ import { TweaksPanel } from './shared/layouts/TweaksPanel';
 import { ME } from './shared/types';
 import {
   HomeMember, VagasMember, VagaDetail, PropostasMember,
-  TrilhasMember, LaboratorioScreen,
+  TrilhasMember,
 } from './screens/screens-member';
+import { LabPage } from './features/lab';
 import { PerfilPage } from './features/perfil';
 import { RankingPage } from './features/ranking';
 import { EventosPage } from './features/eventos';
@@ -75,7 +76,7 @@ export default function App() {
     'm-propostas': <PropostasMember/>,
     'm-trilhas': <TrilhasMember/>,
     'm-ranking': <RankingPage/>,
-    'm-lab': <LaboratorioScreen/>,
+    'm-lab': <LabPage/>,
     'm-artigos': <ArtigosPage/>,
     'm-comp': <CompeticoesPage/>,
     'm-eventos': <EventosPage/>,
