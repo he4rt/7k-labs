@@ -6,7 +6,6 @@ import { TweaksPanel } from './shared/layouts/TweaksPanel';
 import { ME } from './shared/types';
 import {
   HomeMember, VagasMember, VagaDetail, PropostasMember,
-  TrilhasMember,
 } from './screens/screens-member';
 import { LabPage } from './features/lab';
 import { PerfilPage } from './features/perfil';
@@ -14,6 +13,7 @@ import { RankingPage } from './features/ranking';
 import { EventosPage } from './features/eventos';
 import { ArtigosPage } from './features/artigos';
 import { CompeticoesPage } from './features/competicoes';
+import { TrilhasPage } from './features/trilhas';
 
 const TWEAKS_DEFAULT = { primary: 'rose' as string, density: 'compact' as string };
 
@@ -74,7 +74,7 @@ export default function App() {
     'm-vagas': <VagasMember goto={goto}/>,
     'm-vaga': <VagaDetail goto={goto}/>,
     'm-propostas': <PropostasMember/>,
-    'm-trilhas': <TrilhasMember/>,
+    'm-trilhas': <TrilhasPage/>,
     'm-ranking': <RankingPage/>,
     'm-lab': <LabPage/>,
     'm-artigos': <ArtigosPage/>,
