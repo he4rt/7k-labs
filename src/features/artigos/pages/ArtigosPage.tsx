@@ -256,4 +256,4 @@ export function ArtigosPage() {
       )}
     </div>
   );
-
+}
