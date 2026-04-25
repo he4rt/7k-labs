@@ -5,8 +5,9 @@ import type { NavItem, ScreenMeta } from './shared/layouts';
 import { TweaksPanel } from './shared/layouts/TweaksPanel';
 import { ME } from './shared/types';
 import {
-  HomeMember, VagasMember, VagaDetail,
+  HomeMember,
 } from './screens/screens-member';
+import { VagasPage, VagaDetailPage } from './features/vagas';
 import { PropostasPage } from './features/propostas';
 import { LabPage } from './features/lab';
 import { PerfilPage } from './features/perfil';
@@ -72,8 +73,8 @@ export default function App() {
   const SCREENS: Record<string, ReactNode> = {
     'm-home': <HomeMember goto={goto}/>,
     'm-perfil': <PerfilPage/>,
-    'm-vagas': <VagasMember goto={goto}/>,
-    'm-vaga': <VagaDetail goto={goto}/>,
+    'm-vagas': <VagasPage goto={goto}/>,
+    'm-vaga': <VagaDetailPage goto={goto}/>,
     'm-propostas': <PropostasPage/>,
     'm-trilhas': <TrilhasPage/>,
     'm-ranking': <RankingPage/>,
