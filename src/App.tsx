@@ -3,7 +3,7 @@ import { I } from './shared/ui/icons';
 import { AppShell, applyTweaks } from './shared/layouts';
 import type { NavItem, ScreenMeta } from './shared/layouts';
 import { TweaksPanel } from './shared/layouts/TweaksPanel';
-import { ME } from './data';
+import { ME } from './shared/types';
 import {
   HomeMember, VagasMember, VagaDetail, PropostasMember,
   TrilhasMember, RankingScreen, LaboratorioScreen,

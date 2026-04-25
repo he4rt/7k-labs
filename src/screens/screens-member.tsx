@@ -1,7 +1,12 @@
 import { useState as uS, useRef, useEffect } from 'react';
 import { I } from '../shared/ui/icons';
 import { Chip, Avatar, Button, Card, Progress, MatchScore, DatePill, Tabs, StatusChip, MiniCalendar, PlatformIcon } from '../shared/ui/primitives';
-import { ME, PROPOSALS, JOBS, TRACKS, EXPLORE_TRACKS, EVENTS, RANKING } from '../data';
+import { ME } from '../shared/types';
+import { JOBS } from '../features/vagas/data/jobs';
+import { PROPOSALS } from '../features/propostas/data/propostas';
+import { TRACKS, EXPLORE_TRACKS } from '../features/trilhas/data/tracks';
+import { EVENTS } from '../features/eventos/data/events';
+import { RANKING } from '../features/ranking/data/ranking';
 
 const MONTHS_DATA = {
   'ABR 2026': {
