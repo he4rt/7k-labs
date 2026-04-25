@@ -5,8 +5,9 @@ import type { NavItem, ScreenMeta } from './shared/layouts';
 import { TweaksPanel } from './shared/layouts/TweaksPanel';
 import { ME } from './shared/types';
 import {
-  HomeMember, VagasMember, VagaDetail, PropostasMember,
+  HomeMember, VagasMember, VagaDetail,
 } from './screens/screens-member';
+import { PropostasPage } from './features/propostas';
 import { LabPage } from './features/lab';
 import { PerfilPage } from './features/perfil';
 import { RankingPage } from './features/ranking';
@@ -73,7 +74,7 @@ export default function App() {
     'm-perfil': <PerfilPage/>,
     'm-vagas': <VagasMember goto={goto}/>,
     'm-vaga': <VagaDetail goto={goto}/>,
-    'm-propostas': <PropostasMember/>,
+    'm-propostas': <PropostasPage/>,
     'm-trilhas': <TrilhasPage/>,
     'm-ranking': <RankingPage/>,
     'm-lab': <LabPage/>,
